@@ -54,58 +54,58 @@ Any established lens onto technology will eventually become challenged.  The dan
 # A multitude of voices \~ saying what “edge” is
 
 
-> [!INFO] 
+> [!IMPORTANT] 
 > Its about user devices
 
-> [!INFO] 
+> [!IMPORTANT] 
 > Its about devices, user and other, e.g. IoT
 
-> [!INFO] 
+> [!IMPORTANT] 
 > Its about the human interface, regardless of device
 
-> [!INFO] 
+> [!IMPORTANT] 
 > Its about all outwards facing interfaces, human or machine (API)
 
-> [!INFO] 
+> [!IMPORTANT] 
 > Its about mobility
 
-> [!INFO] 
+> [!IMPORTANT] 
 > Its something that can exist outside the network perimeter
 
-> [!INFO] 
+> [!IMPORTANT] 
 > Its about the attack surface
 
-> [!INFO] 
+> [!IMPORTANT] 
 > Its a component of the risk posture in Zero Trust decisions.
 
-> [!INFO] 
+> [!IMPORTANT] 
 > Its the new ease of distribution of workload containerisation towards the war fighter.
 
-> [!INFO] 
+> [!IMPORTANT] 
 > its about the extent of enterprise ownership & management.
 
-> [!INFO] 
+> [!IMPORTANT] 
 > Its about the demarcation between what we control and what we don’t control.
 
-> [!INFO] 
+> [!IMPORTANT] 
 > Our edge or federated NATO edge ?
 
-> [!INFO] 
+> [!IMPORTANT] 
 > Its about the limit of enterprise or partner provisioning
 
-> [!INFO] 
+> [!IMPORTANT] 
 > Its about compute in the hand
 
-> [!INFO] 
+> [!IMPORTANT] 
 > Its about storage in a backpack
 
-> [!INFO] 
+> [!IMPORTANT] 
 > Its about a deployed shipping container of hosting servers.
 
-> [!INFO] 
+> [!IMPORTANT] 
 > Its not just about compute or storage, don’t forget edge networks
 
-> [!INFO] 
+> [!IMPORTANT] 
 > Its about not needing the internet
 
 
