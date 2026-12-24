@@ -1,7 +1,7 @@
 # Evolution Beats Architecture
 
-# The Architect: Or, How I Learned to Stop Worrying and Love Decentralisation
-
+> [!WARNING]
+> # The Architect: Or, How I Learned to Stop Worrying and Love Decentralisation
 
 <the.architect@baddogdown.com>
 
@@ -43,7 +43,8 @@ Attempts at large, prescriptive digital backbones may:
 - Slow delivery
 - Lock MOD into long, brittle programmes
 
-If a backbone emerges naturally from widespread genome adoption, that is evidence of success. If it has to be mandated, it is evidence of failure.
+> [!IMPORTANT]
+> If a backbone emerges naturally from widespread genome adoption, that is evidence of success. If it has to be mandated, it is evidence of failure.
 
 # 4   Genomes enable decentralised evolution
 
@@ -54,7 +55,8 @@ If a backbone emerges naturally from widespread genome adoption, that is evidenc
 - Systems to operate disconnected, degraded, and under contested conditions
 - Enterprise coherence to emerge from proven patterns, not speculation
 
-Diversity of implementation is not a problem.  Divergence of genome is.
+> [!IMPORTANT]
+> Diversity of implementation is not a problem.  Divergence of genome is.
 
 # 5   What the digital genome is (and is not)
 
@@ -67,7 +69,7 @@ Diversity of implementation is not a problem.  Divergence of genome is.
 
 | **It defines:** | **It does not define:** |
 | --- | --- |
-| - Identity - Trust - Authority - Data meaning - Autonomy boundaries - Interoperability rules | - Platforms - Network topologies - Technology stacks - Centralised services - Organisational structures |
+| - Identity<br/> - Trust<br/> - Authority - Data meaning - Autonomy boundaries - Interoperability rules | - Platforms - Network topologies - Technology stacks - Centralised services - Organisational structures |
 
 # 6   Enterprise coherence is an outcome, not a starting point
 

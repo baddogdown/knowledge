@@ -123,11 +123,11 @@ Think about empowering war fighter use cases in DDIL environments.
 > From a geographical, topological, or security‑risk perspective, any emerging technology is likely to have local relevance everywhere. Locality is a property of deployment, not of the technology itself. As interoperability, interfaces, and workload portability mature, digital capabilities are becoming increasingly agnostic to where they run; in the hand, on-prem, partner, cloud…
 
 > [!IMPORTANT]
-> Handheld devices,  IoT devices, backpacks, shipping containers, a type 45, a hosting centre on-prem, an internet connected hosting centre,   can all provide the same class of capability:  **hosting, connectivity, applications, data **and **identity**.
+> Handheld devices,  IoT devices, backpacks, shipping containers, a type 45, a hosting centre on-prem, an internet connected hosting centre,   can all provide the same class of capability:  **hosting, connectivity, applications, data** and **identity**.
 > When all of these environments can deliver the same technology functions, **does it make sense to enforce a single rigid category**?
 
 > [!WARNING]
-> Adopting “edge” **as a technology demarcation** risks fragmenting strategic decisions and re-creating silos in how technology is planned and adopted.  This directly obstructs progress towards SDR goals,  the Digital Targeting Web,  Digital Backbone, Data Fabric and effective Data Centric Security & Interoperability.
+> Adopting “edge” **as a technology demarcation** risks fragmenting strategic decisions and re-creating silos in how technology is planned and adopted.  This directly obstructs progress towards goals of SDR, DTW, Digital Backbone, Data Fabric and effective Data Centric Security & Interoperability.
 
 ---
 
