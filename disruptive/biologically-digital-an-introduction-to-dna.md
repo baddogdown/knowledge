@@ -7,6 +7,9 @@ A thought experiment, starting with the smallest things and letting them shape t
 > [!TIP]
 > **TLDR**:  ✅ skip to the two diagrams at the bottom.  [DNA: starting with the smallest things](#dna-starting-with-the-smallest-things) 
 
+> [!NOTE]
+> **Architectural Context**: For the strategic argument on why a shared digital genome must precede centralised "backbone" architectures, see companion piece: [Evolution Beats Architecture](./evolution-beats-architecture.md). 
+
 ---
 
 ## Setting the scene - vision
@@ -166,7 +169,9 @@ Painting a picture of a possible **composable logical** technical blueprint(?) w
 
 ### Decentralised innovation & traction
 
-See companion document: [Operational Innovation as a Service (OIaaS) ~ Learning from Ukraine’s Innovation Model](./operational-innovation-as-a-service-oiaas-learning-from-ukraines-innovation-model.md)
+See companion documents:
+- [Evolution Beats Architecture](./evolution-beats-architecture.md) — A critique of top-down digital backbones, exploring why decentralised evolution and shared digital genomes must lead before structural optimisation.
+- [Operational Innovation as a Service (OIaaS) ~ Learning from Ukraine’s Innovation Model](./operational-innovation-as-a-service-oiaas-learning-from-ukraines-innovation-model.md)
 
 ### Policy -vs- Principles
 
