@@ -69,7 +69,7 @@ Attempts at large, prescriptive digital backbones may:
 
 | **It defines:** | **It does not define:** |
 | --- | --- |
-| - Identity<br/> - Trust<br/> - Authority - Data meaning - Autonomy boundaries - Interoperability rules | - Platforms - Network topologies - Technology stacks - Centralised services - Organisational structures |
+| - Identity<br/> - Trust<br/> - Authority<br/> - Data meaning<br/> - Autonomy boundaries<br/> - Interoperability rules<br/> | - Platforms<br/> - Network topologies<br/> - Technology stacks<br/> - Centralised services<br/> - Organisational structures |
 
 # 6   Enterprise coherence is an outcome, not a starting point
 
