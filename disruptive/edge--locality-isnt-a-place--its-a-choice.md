@@ -1,15 +1,11 @@
 # Edge: Locality isn’t a place ~ it’s a choice
 
 > [!WARNING]
-> *POSIT:*
-> 
-> **Along with Cloud,  the term Edge is unhelpful if used as a term to describe technology.**
+> *POSIT:* **Along with Cloud,  the term Edge is unhelpful if used as a term to describe technology.**
 >
 
 > [!TIP]
-> *Useful litmus test:*
-> 
-> **In the future,  what will be considered out of scope for edge ?**
+> *Useful litmus test:* **In the future,  what will be considered out of scope for edge ?**
 >
 
 ---
@@ -58,41 +54,59 @@ Any established lens onto technology will eventually become challenged.  The dan
 # A multitude of voices \~ saying what “edge” is
 
 
-> [!INFO] Its about user devices
+> [!INFO] 
+> Its about user devices
 
-> [!INFO] Its about devices, user and other, e.g. IoT
+> [!INFO] 
+> Its about devices, user and other, e.g. IoT
 
-> [!INFO] Its about the human interface, regardless of device
+> [!INFO] 
+> Its about the human interface, regardless of device
 
-> [!INFO] Its about all outwards facing interfaces, human or machine (API)
+> [!INFO] 
+> Its about all outwards facing interfaces, human or machine (API)
 
-> [!INFO] Its about mobility
+> [!INFO] 
+> Its about mobility
 
-> [!INFO] Its something that can exist outside the network perimeter
+> [!INFO] 
+> Its something that can exist outside the network perimeter
 
-> [!INFO] Its about the attack surface
+> [!INFO] 
+> Its about the attack surface
 
-> [!INFO] Its a component of the risk posture in Zero Trust decisions.
+> [!INFO] 
+> Its a component of the risk posture in Zero Trust decisions.
 
-> [!INFO] Its the new ease of distribution of workload containerisation towards the war fighter.
+> [!INFO] 
+> Its the new ease of distribution of workload containerisation towards the war fighter.
 
-> [!INFO] its about the extent of enterprise ownership & management.
+> [!INFO] 
+> its about the extent of enterprise ownership & management.
 
-> [!INFO] Its about the demarcation between what we control and what we don’t control.
+> [!INFO] 
+> Its about the demarcation between what we control and what we don’t control.
 
-> [!INFO] Our edge or federated NATO edge ?
+> [!INFO] 
+> Our edge or federated NATO edge ?
 
-> [!INFO] Its about the limit of enterprise or partner provisioning
+> [!INFO] 
+> Its about the limit of enterprise or partner provisioning
 
-> [!INFO] Its about compute in the hand
+> [!INFO] 
+> Its about compute in the hand
 
-> [!INFO] Its about storage in a backpack
+> [!INFO] 
+> Its about storage in a backpack
 
-> [!INFO] Its about a deployed shipping container of hosting servers.
+> [!INFO] 
+> Its about a deployed shipping container of hosting servers.
 
-> [!INFO] Its not just about compute or storage, don’t forget edge networks
+> [!INFO] 
+> Its not just about compute or storage, don’t forget edge networks
 
-> [!INFO] Its about not needing the internet
+> [!INFO] 
+> Its about not needing the internet
 
 
 
@@ -108,7 +122,7 @@ Think about empowering war fighter use cases in DDIL environments.
 > [!TIP]
 > From a geographical, topological, or security‑risk perspective, any emerging technology is likely to have local relevance everywhere. Locality is a property of deployment, not of the technology itself. As interoperability, interfaces, and workload portability mature, digital capabilities are becoming increasingly agnostic to where they run; in the hand, on-prem, partner, cloud…
 
-> [!INFO]
+> [!IMPORTANT]
 > Handheld devices,  IoT devices, backpacks, shipping containers, a type 45, a hosting centre on-prem, an internet connected hosting centre,   can all provide the same class of capability:  **hosting, connectivity, applications, data **and **identity**.
 > When all of these environments can deliver the same technology functions, **does it make sense to enforce a single rigid category**?
 
