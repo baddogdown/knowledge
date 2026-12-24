@@ -9,6 +9,7 @@ A critique of the “backbone” as a vision due to the likely manner in which M
 
 This sets out an alternative intent and introduces [An introduction to DNA](biologically-digital-an-introduction-to-dna.md)
 
+---
 1   Genomes before backbones  
 2   Evolution does not start with structure  
 3   Backbones are optimisations, not enablers  
@@ -81,11 +82,17 @@ When many genome-compliant systems interact at scale, stable, high-value connect
 *Designing one first is not.*
 
 # SUMMARY
+> [!TIP]
+> Standardise the genes, not the skeleton
 
-|  |  |
-| --- | --- |
-| Standardise the genes, not the skeleton | Enable evolution before optimisation |
-| Govern traits and fitness, not architecture | Let the backbone emerge — do not impose it |
+> [!TIP]
+> Enable evolution before optimisation
 
+> [!TIP]
+> Govern traits and fitness, not architecture
 
-Digital success comes from shared DNA, not heavy spines.
+> [!TIP]
+> Let the backbone emerge — do not impose it
+
+> [!NOTE]
+> **Digital success comes from shared DNA, not heavy spines.**
